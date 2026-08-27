@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: eu-primeiro-api
+  datasource:
+    url: jdbc:h2:mem:lojadb
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+
+    h2:
+      console:
+        enabled: true
+        path: /h2-console
+        settings:
+          web-allow-others: true
+
+    jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+server:
+  port: 8090
